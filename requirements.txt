@@ -1,0 +1,7 @@
+torch
+torchvision
+mediapipe
+opencv-python
+numpy
+pillow
+huggingface_hub
